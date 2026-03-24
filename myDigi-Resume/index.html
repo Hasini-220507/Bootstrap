@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Digital Resume</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">Hasini</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav ms-auto">
+<li><a class="nav-link" href="#home">Home</a></li>
+<li><a class="nav-link" href="#about">About</a></li>
+<li><a class="nav-link" href="#skills">Skills</a></li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">More</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#projects">Projects</a></li>
+<li><a class="dropdown-item" href="#contact">Contact</a></li>
+</ul>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero text-center">
+<h1>Hello, I'm Hasini</h1>
+<p>Frontend Developer</p>
+<button class="btn btn-light" id="hireBtn">Hire Me</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="container my-5">
+<div class="row">
+<div class="col-md-6">
+<img src="images/profile.jpg" class="img-fluid rounded">
+</div>
+
+<div class="col-md-6">
+<h2>About Me</h2>
+<p>I am passionate about web development.</p>
+<div class="alert alert-success">Available for work</div>
+</div>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="container my-5">
+<h2>Skills</h2>
+
+<p>HTML</p>
+<div class="progress mb-2">
+<div class="progress-bar" style="width:90%">90%</div>
+</div>
+
+<p>JS</p>
+<div class="progress mb-2">
+<div class="progress-bar bg-success" style="width:80%">80%</div>
+</div>
+
+<span class="badge bg-primary">React</span>
+<span class="badge bg-warning">Bootstrap</span>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="container my-5">
+<h2>Projects</h2>
+
+<div class="row g-3">
+<div class="col-12 col-md-6 col-lg-4">
+<div class="card">
+<img src="images/project1.jpg" class="card-img-top img-thumbnail">
+
+<div class="card-body">
+<h5>Bank Project</h5>
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">
+View
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="projectModal">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h5>Project Details</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">Banking system project</div>
+</div>
+</div>
+</div>
+
+<!-- EDUCATION TABLE -->
+<section class="container my-5">
+<h2>Education</h2>
+
+<div class="table-responsive">
+<table class="table table-bordered">
+<tr><th>Year</th><th>Course</th></tr>
+<tr><td>2025</td><td>B.Tech</td></tr>
+</table>
+</div>
+</section>
+
+<!-- LIST GROUP -->
+<section class="container my-5">
+<h2>Achievements</h2>
+
+<ul class="list-group">
+<li class="list-group-item">Hackathon Finalist</li>
+<li class="list-group-item">Web Developer</li>
+</ul>
+</section>
+
+<!-- CAROUSEL -->
+<section class="container my-5">
+<h2>Gallery</h2>
+
+<div id="carouselExample" class="carousel slide">
+<div class="carousel-inner">
+
+<div class="carousel-item active">
+<img src="images/img1.jpg" class="d-block w-100 img-fluid">
+</div>
+
+<div class="carousel-item">
+<img src="images/img2.jpg" class="d-block w-100">
+</div>
+
+</div>
+
+<button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev"></button>
+<button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next"></button>
+</div>
+</section>
+
+<!-- COLLAPSE -->
+<section class="container my-5">
+<h2>More Info</h2>
+
+<button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#collapseBox">
+Show Details
+</button>
+
+<div id="collapseBox" class="collapse mt-3">
+<p>This is hidden content</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container my-5">
+<h2>Contact</h2>
+
+<form>
+<input type="text" class="form-control mb-2 is-valid" placeholder="Name">
+
+<input type="email" class="form-control mb-2 is-invalid" placeholder="Email">
+
+<div class="input-group mb-2">
+<span class="input-group-text">@</span>
+<input type="text" class="form-control" placeholder="Username">
+</div>
+
+<textarea class="form-control mb-2"></textarea>
+
+<select class="form-select mb-2">
+<option>Select</option>
+<option>Job</option>
+</select>
+
+<div class="form-check">
+<input type="checkbox" class="form-check-input"> Accept Terms
+</div>
+
+<div class="form-check">
+<input type="radio" name="opt" class="form-check-input"> Option 1
+</div>
+
+<button class="btn btn-success mt-2">
+<i class="bi bi-send"></i> Send
+</button>
+</form>
+</section>
+
+<!-- TOOLTIP + POPOVER -->
+<div class="text-center my-4">
+<button class="btn btn-warning" data-bs-toggle="tooltip" title="Tooltip text">Hover</button>
+<button class="btn btn-danger" data-bs-toggle="popover" data-bs-content="More info">Click</button>
+</div>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3">
+<i class="bi bi-facebook"></i>
+<i class="bi bi-linkedin"></i>
+<p>© 2026 My Resume</p>
+</footer>
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

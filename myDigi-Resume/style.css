@@ -1,0 +1,9 @@
+body {
+  padding-top: 70px;
+}
+
+.hero {
+  background: linear-gradient(to right, #0d6efd, #6610f2);
+  color: white;
+  padding: 100px;
+}
